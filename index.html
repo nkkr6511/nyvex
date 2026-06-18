@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cozy28 Property Management</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    max-width: 700px;
+    margin: auto;
+}
+
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 25px;
+}
+
+.section {
+    padding: 70px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 25px;
+}
+
+.card {
+    padding: 25px;
+    background: #f8f8f8;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact {
+    background: #222;
+    color: white;
+    text-align: center;
+}
+
+.contact a {
+    color: #d4af37;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: #aaa;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+    <h1>Luxury Flats in Central London</h1>
+    <p>
+        Premium short-stay accommodation for business and leisure travellers.
+        Book directly with us or find our properties on Airbnb.
+    </p>
+    <a href="#contact" class="btn">Book Your Stay</a>
+</section>
+
+<section class="section">
+    <h2>Welcome to Cozy28 Property Management</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        We offer beautifully maintained luxury flats in Central London,
+        providing comfort, convenience, and exceptional guest experiences.
+        Whether you're visiting for business, tourism, or a family stay,
+        our properties are perfectly located near London's top attractions,
+        transport links, restaurants, and shopping destinations.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Why Stay With Us?</h2>
+    <div class="features">
+        <div class="card">
+            <h3>Prime Locations</h3>
+            <p>Luxury apartments in sought-after Central London areas.</p>
+        </div>
+
+        <div class="card">
+            <h3>Direct Bookings</h3>
+            <p>Book directly with us for the best rates and personalised service.</p>
+        </div>
+
+        <div class="card">
+            <h3>Airbnb Friendly</h3>
+            <p>Our properties are also available through Airbnb for added convenience.</p>
+        </div>
+
+        <div class="card">
+            <h3>24/7 Support</h3>
+            <p>Dedicated assistance throughout your stay.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section contact" id="contact">
+    <h2>Contact Us</h2>
+    <br>
+    <p><strong>Phone:</strong> 07356 235522</p>
+    <p><strong>Email:</strong>
+        <a href="mailto:Cozy28@outlook.com">Cozy28@outlook.com</a>
+    </p>
+    <br>
+    <p>
+        For direct bookings, availability enquiries, or long-term stays,
+        please get in touch and we'll be happy to assist.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Cozy28 Property Management | Luxury Flats in Central London</p>
+</footer>
+
+</body>
+</html>
